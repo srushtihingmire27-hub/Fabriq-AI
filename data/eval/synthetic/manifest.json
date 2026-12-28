@@ -1,0 +1,405 @@
+{
+  "generated_by": "scripts/make_eval_dataset.py",
+  "seed": 42,
+  "size": {
+    "width": 512,
+    "height": 384
+  },
+  "clusters": [
+    {
+      "id": "clusters_two_60_40",
+      "file": "images/clusters_two_60_40.png",
+      "description": "Two-colour block: 60% dusty rose / 40% burgundy",
+      "width": 512,
+      "height": 384,
+      "expected_cluster_count": 2,
+      "k": 4,
+      "clusters": [
+        {
+          "name": "Dusty Rose",
+          "rgb": [
+            183,
+            110,
+            121
+          ],
+          "share": 0.6
+        },
+        {
+          "name": "Burgundy",
+          "rgb": [
+            128,
+            0,
+            32
+          ],
+          "share": 0.4
+        }
+      ]
+    },
+    {
+      "id": "clusters_three_50_30_20",
+      "file": "images/clusters_three_50_30_20.png",
+      "description": "Three-colour block: 50% dusty rose / 30% beige / 20% burgundy",
+      "width": 512,
+      "height": 384,
+      "expected_cluster_count": 3,
+      "k": 5,
+      "clusters": [
+        {
+          "name": "Dusty Rose",
+          "rgb": [
+            183,
+            110,
+            121
+          ],
+          "share": 0.5
+        },
+        {
+          "name": "Beige",
+          "rgb": [
+            210,
+            180,
+            140
+          ],
+          "share": 0.3
+        },
+        {
+          "name": "Burgundy",
+          "rgb": [
+            128,
+            0,
+            32
+          ],
+          "share": 0.2
+        }
+      ]
+    },
+    {
+      "id": "clusters_four_40_30_20_10",
+      "file": "images/clusters_four_40_30_20_10.png",
+      "description": "Four-colour block: 40% dusty rose / 30% beige / 20% sage / 10% burgundy",
+      "width": 512,
+      "height": 384,
+      "expected_cluster_count": 4,
+      "k": 6,
+      "clusters": [
+        {
+          "name": "Dusty Rose",
+          "rgb": [
+            183,
+            110,
+            121
+          ],
+          "share": 0.4
+        },
+        {
+          "name": "Beige",
+          "rgb": [
+            210,
+            180,
+            140
+          ],
+          "share": 0.3
+        },
+        {
+          "name": "Sage Green",
+          "rgb": [
+            156,
+            175,
+            136
+          ],
+          "share": 0.2
+        },
+        {
+          "name": "Burgundy",
+          "rgb": [
+            128,
+            0,
+            32
+          ],
+          "share": 0.1
+        }
+      ]
+    },
+    {
+      "id": "clusters_five_equal",
+      "file": "images/clusters_five_equal.png",
+      "description": "Five-colour horizontal bands, 20% each",
+      "width": 512,
+      "height": 384,
+      "expected_cluster_count": 5,
+      "k": 7,
+      "clusters": [
+        {
+          "name": "Dusty Rose",
+          "rgb": [
+            183,
+            110,
+            121
+          ],
+          "share": 0.2
+        },
+        {
+          "name": "Burgundy",
+          "rgb": [
+            128,
+            0,
+            32
+          ],
+          "share": 0.2
+        },
+        {
+          "name": "Beige",
+          "rgb": [
+            210,
+            180,
+            140
+          ],
+          "share": 0.2
+        },
+        {
+          "name": "Sage Green",
+          "rgb": [
+            156,
+            175,
+            136
+          ],
+          "share": 0.2
+        },
+        {
+          "name": "Lavender",
+          "rgb": [
+            181,
+            126,
+            220
+          ],
+          "share": 0.2
+        }
+      ]
+    },
+    {
+      "id": "clusters_six_weighted",
+      "file": "images/clusters_six_weighted.png",
+      "description": "Six-colour horizontal bands: 30/20/15/15/10/10%",
+      "width": 512,
+      "height": 384,
+      "expected_cluster_count": 6,
+      "k": 8,
+      "clusters": [
+        {
+          "name": "Dusty Rose",
+          "rgb": [
+            183,
+            110,
+            121
+          ],
+          "share": 0.3
+        },
+        {
+          "name": "Beige",
+          "rgb": [
+            210,
+            180,
+            140
+          ],
+          "share": 0.2
+        },
+        {
+          "name": "Sage Green",
+          "rgb": [
+            156,
+            175,
+            136
+          ],
+          "share": 0.15
+        },
+        {
+          "name": "Lavender",
+          "rgb": [
+            181,
+            126,
+            220
+          ],
+          "share": 0.15
+        },
+        {
+          "name": "Chocolate Brown",
+          "rgb": [
+            101,
+            67,
+            33
+          ],
+          "share": 0.1
+        },
+        {
+          "name": "Burgundy",
+          "rgb": [
+            128,
+            0,
+            32
+          ],
+          "share": 0.1
+        }
+      ]
+    },
+    {
+      "id": "clusters_shaded_two_rose_beige",
+      "file": "images/clusters_shaded_two_rose_beige.png",
+      "description": "Two shaded panels (dusty rose | beige) with \u00b112%/\u00b110% lighting ramps",
+      "width": 512,
+      "height": 384,
+      "expected_cluster_count": 2,
+      "k": 5,
+      "clusters": [
+        {
+          "name": "Dusty Rose",
+          "rgb": [
+            183,
+            110,
+            121
+          ],
+          "share": 0.5
+        },
+        {
+          "name": "Beige",
+          "rgb": [
+            210,
+            180,
+            140
+          ],
+          "share": 0.5
+        }
+      ]
+    },
+    {
+      "id": "clusters_shaded_three_rose_sage_burgundy",
+      "file": "images/clusters_shaded_three_rose_sage_burgundy.png",
+      "description": "Three shaded panels (rose | sage | burgundy) with \u00b110%/\u00b112%/\u00b110% lighting ramps",
+      "width": 512,
+      "height": 384,
+      "expected_cluster_count": 3,
+      "k": 5,
+      "clusters": [
+        {
+          "name": "Dusty Rose",
+          "rgb": [
+            183,
+            110,
+            121
+          ],
+          "share": 0.4492
+        },
+        {
+          "name": "Sage Green",
+          "rgb": [
+            156,
+            175,
+            136
+          ],
+          "share": 0.3496
+        },
+        {
+          "name": "Burgundy",
+          "rgb": [
+            128,
+            0,
+            32
+          ],
+          "share": 0.2012
+        }
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "pattern_solid",
+      "file": "images/pattern_solid.png",
+      "description": "Solid dusty rose",
+      "accepted_patterns": [
+        "solid or tonal"
+      ],
+      "k": 5
+    },
+    {
+      "id": "pattern_gradient",
+      "file": "images/pattern_gradient.png",
+      "description": "Smooth shaded gradient from light dusty rose to deep burgundy",
+      "accepted_patterns": [
+        "solid or tonal"
+      ],
+      "k": 5
+    },
+    {
+      "id": "pattern_stripes_wide",
+      "file": "images/pattern_stripes_wide.png",
+      "description": "Wide vertical stripes (period 64 px)",
+      "accepted_patterns": [
+        "periodic / geometric"
+      ],
+      "k": 5
+    },
+    {
+      "id": "pattern_stripes_medium",
+      "file": "images/pattern_stripes_medium.png",
+      "description": "Medium vertical stripes (period 24 px)",
+      "accepted_patterns": [
+        "periodic / geometric"
+      ],
+      "k": 5
+    },
+    {
+      "id": "pattern_stripes_narrow",
+      "file": "images/pattern_stripes_narrow.png",
+      "description": "Narrow vertical stripes (period 8 px)",
+      "accepted_patterns": [
+        "periodic / geometric"
+      ],
+      "k": 5
+    },
+    {
+      "id": "pattern_checker_40",
+      "file": "images/pattern_checker_40.png",
+      "description": "Large checkerboard (40 px cells)",
+      "accepted_patterns": [
+        "periodic / geometric"
+      ],
+      "k": 5
+    },
+    {
+      "id": "pattern_checker_12",
+      "file": "images/pattern_checker_12.png",
+      "description": "Small checkerboard (12 px cells)",
+      "accepted_patterns": [
+        "periodic / geometric"
+      ],
+      "k": 5
+    },
+    {
+      "id": "pattern_two_tone",
+      "file": "images/pattern_two_tone.png",
+      "description": "Two flat colour blocks: dusty rose + beige",
+      "accepted_patterns": [
+        "multi-tone"
+      ],
+      "k": 5
+    },
+    {
+      "id": "pattern_quadrants",
+      "file": "images/pattern_quadrants.png",
+      "description": "Four colour blocks: rose, beige, sage, lavender",
+      "accepted_patterns": [
+        "multi-tone"
+      ],
+      "k": 5
+    },
+    {
+      "id": "pattern_noise",
+      "file": "images/pattern_noise.png",
+      "description": "Sensor-like noise around a single dusty-rose colour",
+      "accepted_patterns": [
+        "solid or tonal",
+        "subtle texture"
+      ],
+      "k": 5
+    }
+  ]
+}

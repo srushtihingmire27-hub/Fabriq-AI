@@ -1,0 +1,2580 @@
+{
+  "metadata": {
+    "date_utc": "2026-12-28 10:59:52 UTC",
+    "python": "3.11.18",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_count": 8,
+    "versions": {
+      "numpy": "2.4.6",
+      "opencv": "5.1.0",
+      "pillow": "13.0.0",
+      "scikit-learn": "1.9.1",
+      "scikit-image": "0.26.0",
+      "scipy": "1.17.1",
+      "streamlit": "1.69.0",
+      "matplotlib": "3.11.2"
+    },
+    "seeds": {
+      "dataset": 42,
+      "pipeline": 42
+    }
+  },
+  "palette_recovery": {
+    "lab": [
+      {
+        "n_clusters": 2,
+        "expected_clusters": 2,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.0,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.0,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 60.0
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 40.0
+          }
+        ],
+        "id": "clusters_two_60_40",
+        "k_requested": 4,
+        "description": "Two-colour block: 60% dusty rose / 40% burgundy"
+      },
+      {
+        "n_clusters": 3,
+        "expected_clusters": 3,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.07,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.1,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 50.0
+          },
+          {
+            "rgb": [
+              210,
+              180,
+              140
+            ],
+            "hex": "#d2b48c",
+            "percentage": 30.1
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 19.9
+          }
+        ],
+        "id": "clusters_three_50_30_20",
+        "k_requested": 5,
+        "description": "Three-colour block: 50% dusty rose / 30% beige / 20% burgundy"
+      },
+      {
+        "n_clusters": 4,
+        "expected_clusters": 4,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.05,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.1,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 40.0
+          },
+          {
+            "rgb": [
+              210,
+              180,
+              140
+            ],
+            "hex": "#d2b48c",
+            "percentage": 30.1
+          },
+          {
+            "rgb": [
+              156,
+              175,
+              136
+            ],
+            "hex": "#9caf88",
+            "percentage": 19.9
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 10.0
+          }
+        ],
+        "id": "clusters_four_40_30_20_10",
+        "k_requested": 6,
+        "description": "Four-colour block: 40% dusty rose / 30% beige / 20% sage / 10% burgundy"
+      },
+      {
+        "n_clusters": 5,
+        "expected_clusters": 5,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.08,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.2,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 20.1
+          },
+          {
+            "rgb": [
+              156,
+              175,
+              136
+            ],
+            "hex": "#9caf88",
+            "percentage": 20.1
+          },
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 20.0
+          },
+          {
+            "rgb": [
+              210,
+              180,
+              140
+            ],
+            "hex": "#d2b48c",
+            "percentage": 20.0
+          },
+          {
+            "rgb": [
+              181,
+              126,
+              220
+            ],
+            "hex": "#b57edc",
+            "percentage": 19.8
+          }
+        ],
+        "id": "clusters_five_equal",
+        "k_requested": 7,
+        "description": "Five-colour horizontal bands, 20% each"
+      },
+      {
+        "n_clusters": 6,
+        "expected_clusters": 6,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.1,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.3,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 29.9
+          },
+          {
+            "rgb": [
+              210,
+              180,
+              140
+            ],
+            "hex": "#d2b48c",
+            "percentage": 20.1
+          },
+          {
+            "rgb": [
+              156,
+              175,
+              136
+            ],
+            "hex": "#9caf88",
+            "percentage": 15.1
+          },
+          {
+            "rgb": [
+              181,
+              126,
+              220
+            ],
+            "hex": "#b57edc",
+            "percentage": 15.1
+          },
+          {
+            "rgb": [
+              101,
+              67,
+              33
+            ],
+            "hex": "#654321",
+            "percentage": 9.9
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 9.9
+          }
+        ],
+        "id": "clusters_six_weighted",
+        "k_requested": 8,
+        "description": "Six-colour horizontal bands: 30/20/15/15/10/10%"
+      },
+      {
+        "n_clusters": 5,
+        "expected_clusters": 2,
+        "mean_delta_e": 1.684,
+        "max_delta_e": 2.978,
+        "share_mae_pct": 28.9,
+        "unmatched_share_pct": 57.8,
+        "total_variation_pct": 57.8,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              172,
+              104,
+              114
+            ],
+            "hex": "#ac6872",
+            "percentage": 25.6
+          },
+          {
+            "rgb": [
+              194,
+              117,
+              128
+            ],
+            "hex": "#c27580",
+            "percentage": 24.4
+          },
+          {
+            "rgb": [
+              196,
+              168,
+              131
+            ],
+            "hex": "#c4a883",
+            "percentage": 17.4
+          },
+          {
+            "rgb": [
+              211,
+              181,
+              140
+            ],
+            "hex": "#d3b58c",
+            "percentage": 16.6
+          },
+          {
+            "rgb": [
+              224,
+              192,
+              150
+            ],
+            "hex": "#e0c096",
+            "percentage": 16.0
+          }
+        ],
+        "id": "clusters_shaded_two_rose_beige",
+        "k_requested": 5,
+        "description": "Two shaded panels (dusty rose | beige) with \u00b112%/\u00b110% lighting ramps"
+      },
+      {
+        "n_clusters": 5,
+        "expected_clusters": 3,
+        "mean_delta_e": 1.708,
+        "max_delta_e": 2.783,
+        "share_mae_pct": 12.97,
+        "unmatched_share_pct": 38.9,
+        "total_variation_pct": 38.9,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              192,
+              115,
+              127
+            ],
+            "hex": "#c0737f",
+            "percentage": 23.0
+          },
+          {
+            "rgb": [
+              174,
+              104,
+              115
+            ],
+            "hex": "#ae6873",
+            "percentage": 21.9
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 20.1
+          },
+          {
+            "rgb": [
+              165,
+              185,
+              144
+            ],
+            "hex": "#a5b990",
+            "percentage": 18.0
+          },
+          {
+            "rgb": [
+              146,
+              164,
+              127
+            ],
+            "hex": "#92a47f",
+            "percentage": 17.0
+          }
+        ],
+        "id": "clusters_shaded_three_rose_sage_burgundy",
+        "k_requested": 5,
+        "description": "Three shaded panels (rose | sage | burgundy) with \u00b110%/\u00b112%/\u00b110% lighting ramps"
+      }
+    ],
+    "rgb": [
+      {
+        "n_clusters": 2,
+        "expected_clusters": 2,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.0,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.0,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 60.0
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 40.0
+          }
+        ],
+        "id": "clusters_two_60_40",
+        "k_requested": 4,
+        "description": "Two-colour block: 60% dusty rose / 40% burgundy"
+      },
+      {
+        "n_clusters": 3,
+        "expected_clusters": 3,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.07,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.1,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 50.0
+          },
+          {
+            "rgb": [
+              210,
+              180,
+              140
+            ],
+            "hex": "#d2b48c",
+            "percentage": 30.1
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 19.9
+          }
+        ],
+        "id": "clusters_three_50_30_20",
+        "k_requested": 5,
+        "description": "Three-colour block: 50% dusty rose / 30% beige / 20% burgundy"
+      },
+      {
+        "n_clusters": 4,
+        "expected_clusters": 4,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.05,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.1,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 40.0
+          },
+          {
+            "rgb": [
+              210,
+              180,
+              140
+            ],
+            "hex": "#d2b48c",
+            "percentage": 30.1
+          },
+          {
+            "rgb": [
+              156,
+              175,
+              136
+            ],
+            "hex": "#9caf88",
+            "percentage": 19.9
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 10.0
+          }
+        ],
+        "id": "clusters_four_40_30_20_10",
+        "k_requested": 6,
+        "description": "Four-colour block: 40% dusty rose / 30% beige / 20% sage / 10% burgundy"
+      },
+      {
+        "n_clusters": 5,
+        "expected_clusters": 5,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.08,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.2,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 20.1
+          },
+          {
+            "rgb": [
+              156,
+              175,
+              136
+            ],
+            "hex": "#9caf88",
+            "percentage": 20.1
+          },
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 20.0
+          },
+          {
+            "rgb": [
+              210,
+              180,
+              140
+            ],
+            "hex": "#d2b48c",
+            "percentage": 20.0
+          },
+          {
+            "rgb": [
+              181,
+              126,
+              220
+            ],
+            "hex": "#b57edc",
+            "percentage": 19.8
+          }
+        ],
+        "id": "clusters_five_equal",
+        "k_requested": 7,
+        "description": "Five-colour horizontal bands, 20% each"
+      },
+      {
+        "n_clusters": 6,
+        "expected_clusters": 6,
+        "mean_delta_e": 0.0,
+        "max_delta_e": 0.0,
+        "share_mae_pct": 0.1,
+        "unmatched_share_pct": 0.0,
+        "total_variation_pct": 0.3,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              183,
+              110,
+              121
+            ],
+            "hex": "#b76e79",
+            "percentage": 29.9
+          },
+          {
+            "rgb": [
+              210,
+              180,
+              140
+            ],
+            "hex": "#d2b48c",
+            "percentage": 20.1
+          },
+          {
+            "rgb": [
+              156,
+              175,
+              136
+            ],
+            "hex": "#9caf88",
+            "percentage": 15.1
+          },
+          {
+            "rgb": [
+              181,
+              126,
+              220
+            ],
+            "hex": "#b57edc",
+            "percentage": 15.1
+          },
+          {
+            "rgb": [
+              101,
+              67,
+              33
+            ],
+            "hex": "#654321",
+            "percentage": 9.9
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 9.9
+          }
+        ],
+        "id": "clusters_six_weighted",
+        "k_requested": 8,
+        "description": "Six-colour horizontal bands: 30/20/15/15/10/10%"
+      },
+      {
+        "n_clusters": 5,
+        "expected_clusters": 2,
+        "mean_delta_e": 1.786,
+        "max_delta_e": 2.978,
+        "share_mae_pct": 28.9,
+        "unmatched_share_pct": 57.8,
+        "total_variation_pct": 57.8,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              172,
+              104,
+              114
+            ],
+            "hex": "#ac6872",
+            "percentage": 25.6
+          },
+          {
+            "rgb": [
+              194,
+              117,
+              128
+            ],
+            "hex": "#c27580",
+            "percentage": 24.4
+          },
+          {
+            "rgb": [
+              197,
+              169,
+              131
+            ],
+            "hex": "#c5a983",
+            "percentage": 18.6
+          },
+          {
+            "rgb": [
+              212,
+              182,
+              141
+            ],
+            "hex": "#d4b68d",
+            "percentage": 16.6
+          },
+          {
+            "rgb": [
+              225,
+              193,
+              150
+            ],
+            "hex": "#e1c196",
+            "percentage": 14.8
+          }
+        ],
+        "id": "clusters_shaded_two_rose_beige",
+        "k_requested": 5,
+        "description": "Two shaded panels (dusty rose | beige) with \u00b112%/\u00b110% lighting ramps"
+      },
+      {
+        "n_clusters": 5,
+        "expected_clusters": 3,
+        "mean_delta_e": 1.744,
+        "max_delta_e": 2.783,
+        "share_mae_pct": 12.97,
+        "unmatched_share_pct": 38.9,
+        "total_variation_pct": 38.9,
+        "percentages_sum_to_100": true,
+        "palette": [
+          {
+            "rgb": [
+              174,
+              105,
+              115
+            ],
+            "hex": "#ae6973",
+            "percentage": 23.0
+          },
+          {
+            "rgb": [
+              192,
+              116,
+              127
+            ],
+            "hex": "#c0747f",
+            "percentage": 21.9
+          },
+          {
+            "rgb": [
+              128,
+              0,
+              32
+            ],
+            "hex": "#800020",
+            "percentage": 20.1
+          },
+          {
+            "rgb": [
+              165,
+              185,
+              144
+            ],
+            "hex": "#a5b990",
+            "percentage": 18.0
+          },
+          {
+            "rgb": [
+              146,
+              164,
+              127
+            ],
+            "hex": "#92a47f",
+            "percentage": 17.0
+          }
+        ],
+        "id": "clusters_shaded_three_rose_sage_burgundy",
+        "k_requested": 5,
+        "description": "Three shaded panels (rose | sage | burgundy) with \u00b110%/\u00b112%/\u00b110% lighting ramps"
+      }
+    ],
+    "by_space": {
+      "lab": {
+        "cases": 7,
+        "mean_delta_e": 0.485,
+        "worst_case_delta_e": 2.978,
+        "mean_share_mae_pct": 6.02,
+        "mean_total_variation_pct": 13.91,
+        "all_sums_exact_100": true
+      },
+      "rgb": {
+        "cases": 7,
+        "mean_delta_e": 0.504,
+        "worst_case_delta_e": 2.978,
+        "mean_share_mae_pct": 6.02,
+        "mean_total_variation_pct": 13.91,
+        "all_sums_exact_100": true
+      }
+    },
+    "summary": {
+      "clean_cases": 5,
+      "shaded_cases": 2,
+      "clean_mean_delta_e": {
+        "lab": 0.0,
+        "rgb": 0.0
+      },
+      "shaded_mean_delta_e": {
+        "lab": 1.696,
+        "rgb": 1.765
+      },
+      "shaded_mean_total_variation_pct": {
+        "lab": 48.35,
+        "rgb": 48.35
+      }
+    }
+  },
+  "pattern_synthetic": {
+    "rows": [
+      {
+        "id": "pattern_solid",
+        "description": "Solid dusty rose",
+        "expected": [
+          "solid or tonal"
+        ],
+        "predicted": "solid or tonal",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.0,
+        "spatial_mixing": 0.0,
+        "color_family_count": 1
+      },
+      {
+        "id": "pattern_gradient",
+        "description": "Smooth shaded gradient from light dusty rose to deep burgundy",
+        "expected": [
+          "solid or tonal"
+        ],
+        "predicted": "solid or tonal",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.0,
+        "spatial_mixing": 0.0,
+        "color_family_count": 1
+      },
+      {
+        "id": "pattern_stripes_wide",
+        "description": "Wide vertical stripes (period 64 px)",
+        "expected": [
+          "periodic / geometric"
+        ],
+        "predicted": "periodic / geometric",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.902,
+        "spatial_mixing": 0.0,
+        "color_family_count": 1
+      },
+      {
+        "id": "pattern_stripes_medium",
+        "description": "Medium vertical stripes (period 24 px)",
+        "expected": [
+          "periodic / geometric"
+        ],
+        "predicted": "periodic / geometric",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.986,
+        "spatial_mixing": 0.0,
+        "color_family_count": 1
+      },
+      {
+        "id": "pattern_stripes_narrow",
+        "description": "Narrow vertical stripes (period 8 px)",
+        "expected": [
+          "periodic / geometric"
+        ],
+        "predicted": "periodic / geometric",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.998,
+        "spatial_mixing": 0.4,
+        "color_family_count": 1
+      },
+      {
+        "id": "pattern_checker_40",
+        "description": "Large checkerboard (40 px cells)",
+        "expected": [
+          "periodic / geometric"
+        ],
+        "predicted": "periodic / geometric",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.874,
+        "spatial_mixing": 0.021,
+        "color_family_count": 2
+      },
+      {
+        "id": "pattern_checker_12",
+        "description": "Small checkerboard (12 px cells)",
+        "expected": [
+          "periodic / geometric"
+        ],
+        "predicted": "periodic / geometric",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.99,
+        "spatial_mixing": 0.142,
+        "color_family_count": 2
+      },
+      {
+        "id": "pattern_two_tone",
+        "description": "Two flat colour blocks: dusty rose + beige",
+        "expected": [
+          "multi-tone"
+        ],
+        "predicted": "multi-tone",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.0,
+        "spatial_mixing": 0.0,
+        "color_family_count": 2
+      },
+      {
+        "id": "pattern_quadrants",
+        "description": "Four colour blocks: rose, beige, sage, lavender",
+        "expected": [
+          "multi-tone"
+        ],
+        "predicted": "multi-tone",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.436,
+        "spatial_mixing": 0.001,
+        "color_family_count": 4
+      },
+      {
+        "id": "pattern_noise",
+        "description": "Sensor-like noise around a single dusty-rose colour",
+        "expected": [
+          "solid or tonal",
+          "subtle texture"
+        ],
+        "predicted": "solid or tonal",
+        "confidence": "medium",
+        "correct": true,
+        "repetition_score": 0.021,
+        "spatial_mixing": 0.005,
+        "color_family_count": 1
+      }
+    ],
+    "correct": 10,
+    "total": 10,
+    "accuracy": 1.0
+  },
+  "real_images": {
+    "rows": [
+      {
+        "id": "real_01_grey_weave",
+        "title": "Webtreats FreeTileable Fabric Textures-6",
+        "creator": "webtreats",
+        "license": "by 2.0",
+        "anchor_hex": "#8d96a3",
+        "anchor_description": "muted blue-grey woven diamonds",
+        "source_size": [
+          600,
+          600
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#82848a",
+        "top1_name": "Gray",
+        "top1_share": 29.4,
+        "top1_delta_e": 7.05,
+        "top1_hit": true,
+        "top2_delta_e": 5.62,
+        "top2_hit": true,
+        "palette": [
+          {
+            "hex": "#82848a",
+            "name": "Gray",
+            "share": 29.4,
+            "delta_e": 3.6
+          },
+          {
+            "hex": "#9d9ea2",
+            "name": "Darkgray",
+            "share": 25.7,
+            "delta_e": 3.9
+          },
+          {
+            "hex": "#676a72",
+            "name": "Dimgray",
+            "share": 21.8,
+            "delta_e": 4.5
+          },
+          {
+            "hex": "#bdbdbe",
+            "name": "Silver",
+            "share": 15.3,
+            "delta_e": 0.9
+          },
+          {
+            "hex": "#444958",
+            "name": "Charcoal",
+            "share": 7.8,
+            "delta_e": 6.9
+          }
+        ],
+        "pattern_expected": "periodic / geometric",
+        "pattern_predicted": "solid or tonal",
+        "pattern_confidence": "medium",
+        "pattern_repetition": 0.361,
+        "pattern_correct": false,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 7.05
+      },
+      {
+        "id": "real_02_soft_folds",
+        "title": "DesignM.ag Fabric Texture - 10",
+        "creator": "designm.ag",
+        "license": "by 2.0",
+        "anchor_hex": "#a3b0b0",
+        "anchor_description": "pale grey-teal soft folds",
+        "source_size": [
+          600,
+          449
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#8e9c9a",
+        "top1_name": "Darkgray",
+        "top1_share": 32.9,
+        "top1_delta_e": 6.25,
+        "top1_hit": true,
+        "top2_delta_e": 6.25,
+        "top2_hit": true,
+        "palette": [
+          {
+            "hex": "#8e9c9a",
+            "name": "Darkgray",
+            "share": 32.9,
+            "delta_e": 8.4
+          },
+          {
+            "hex": "#728080",
+            "name": "Gray",
+            "share": 24.3,
+            "delta_e": 6.8
+          },
+          {
+            "hex": "#aab9b4",
+            "name": "Silver",
+            "share": 21.5,
+            "delta_e": 8.1
+          },
+          {
+            "hex": "#515d5d",
+            "name": "Dimgray",
+            "share": 13.3,
+            "delta_e": 8.1
+          },
+          {
+            "hex": "#2d3233",
+            "name": "Charcoal",
+            "share": 8.0,
+            "delta_e": 8.0
+          }
+        ],
+        "pattern_expected": "solid or tonal",
+        "pattern_predicted": "solid or tonal",
+        "pattern_confidence": "medium",
+        "pattern_repetition": 0.218,
+        "pattern_correct": true,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 6.25
+      },
+      {
+        "id": "real_03_green_plaid",
+        "title": "Webtreats Free Tileable Fabric Textures-7",
+        "creator": "webtreats",
+        "license": "by 2.0",
+        "anchor_hex": "#6f8a5c",
+        "anchor_description": "moss green plaid",
+        "source_size": [
+          600,
+          600
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#576f49",
+        "top1_name": "Darkolivegreen",
+        "top1_share": 30.6,
+        "top1_delta_e": 10.45,
+        "top1_hit": true,
+        "top2_delta_e": 10.45,
+        "top2_hit": true,
+        "palette": [
+          {
+            "hex": "#576f49",
+            "name": "Darkolivegreen",
+            "share": 30.6,
+            "delta_e": 6.1
+          },
+          {
+            "hex": "#596c4e",
+            "name": "Darkolivegreen",
+            "share": 26.3,
+            "delta_e": 8.0
+          },
+          {
+            "hex": "#465a39",
+            "name": "Darkolivegreen",
+            "share": 23.5,
+            "delta_e": 8.7
+          },
+          {
+            "hex": "#6b835e",
+            "name": "Olive Green",
+            "share": 11.9,
+            "delta_e": 9.3
+          },
+          {
+            "hex": "#2e4023",
+            "name": "Darkslategray",
+            "share": 7.7,
+            "delta_e": 14.5
+          }
+        ],
+        "pattern_expected": "periodic / geometric",
+        "pattern_predicted": "periodic / geometric",
+        "pattern_confidence": "low",
+        "pattern_repetition": 0.658,
+        "pattern_correct": true,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 10.45
+      },
+      {
+        "id": "real_04_blue_plaid",
+        "title": "Blue Plaid Fabric",
+        "creator": "joncutrer",
+        "license": "cc0 1.0",
+        "anchor_hex": "#4a6478",
+        "anchor_description": "slate blue plaid with cream",
+        "source_size": [
+          600,
+          449
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#a5a89b",
+        "top1_name": "Darkgray",
+        "top1_share": 27.1,
+        "top1_delta_e": 31.08,
+        "top1_hit": false,
+        "top2_delta_e": 15.1,
+        "top2_hit": false,
+        "palette": [
+          {
+            "hex": "#a5a89b",
+            "name": "Darkgray",
+            "share": 27.1,
+            "delta_e": 7.0
+          },
+          {
+            "hex": "#2e394c",
+            "name": "Charcoal",
+            "share": 25.1,
+            "delta_e": 7.2
+          },
+          {
+            "hex": "#7c827e",
+            "name": "Gray",
+            "share": 18.2,
+            "delta_e": 4.3
+          },
+          {
+            "hex": "#406264",
+            "name": "Darkslategray",
+            "share": 15.1,
+            "delta_e": 6.6
+          },
+          {
+            "hex": "#ddd5c0",
+            "name": "Antiquewhite",
+            "share": 14.5,
+            "delta_e": 6.3
+          }
+        ],
+        "pattern_expected": "periodic / geometric",
+        "pattern_predicted": "periodic / geometric",
+        "pattern_confidence": "low",
+        "pattern_repetition": 0.632,
+        "pattern_correct": true,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 31.08
+      },
+      {
+        "id": "real_05_green_gold_stripe",
+        "title": "Green and Gold Striped Fabric",
+        "creator": "shaire productions",
+        "license": "by 2.0",
+        "anchor_hex": "#1e8a78",
+        "anchor_description": "teal-green fabric with fine gold stripes",
+        "source_size": [
+          600,
+          800
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#1f6858",
+        "top1_name": "Teal",
+        "top1_share": 38.3,
+        "top1_delta_e": 12.12,
+        "top1_hit": false,
+        "top2_delta_e": 1.95,
+        "top2_hit": true,
+        "palette": [
+          {
+            "hex": "#1f6858",
+            "name": "Teal",
+            "share": 38.3,
+            "delta_e": 11.2
+          },
+          {
+            "hex": "#2b8c7e",
+            "name": "Darkcyan",
+            "share": 36.0,
+            "delta_e": 5.7
+          },
+          {
+            "hex": "#164137",
+            "name": "Darkslategray",
+            "share": 21.1,
+            "delta_e": 8.1
+          },
+          {
+            "hex": "#5f8057",
+            "name": "Seagreen",
+            "share": 3.3,
+            "delta_e": 8.7
+          },
+          {
+            "hex": "#b8ab67",
+            "name": "Darkkhaki",
+            "share": 1.3,
+            "delta_e": 3.9
+          }
+        ],
+        "pattern_expected": "periodic / geometric",
+        "pattern_predicted": "solid or tonal",
+        "pattern_confidence": "medium",
+        "pattern_repetition": 0.52,
+        "pattern_correct": false,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 12.12
+      },
+      {
+        "id": "real_06_floral_print",
+        "title": "Floral fabric",
+        "creator": "Henry S\u00f6derlund",
+        "license": "by 2.0",
+        "anchor_hex": "#cf5f86",
+        "anchor_description": "floral print dominated by pink blossoms",
+        "source_size": [
+          600,
+          899
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#b4b4b6",
+        "top1_name": "Darkgray",
+        "top1_share": 30.7,
+        "top1_delta_e": 28.81,
+        "top1_hit": false,
+        "top2_delta_e": 27.53,
+        "top2_hit": false,
+        "palette": [
+          {
+            "hex": "#b4b4b6",
+            "name": "Darkgray",
+            "share": 30.7,
+            "delta_e": 3.3
+          },
+          {
+            "hex": "#6f7680",
+            "name": "Slategray",
+            "share": 21.4,
+            "delta_e": 5.0
+          },
+          {
+            "hex": "#2f1f22",
+            "name": "Black",
+            "share": 19.7,
+            "delta_e": 12.9
+          },
+          {
+            "hex": "#9e446b",
+            "name": "Deep Plum",
+            "share": 19.6,
+            "delta_e": 9.3
+          },
+          {
+            "hex": "#7e7c51",
+            "name": "Olive Green",
+            "share": 8.6,
+            "delta_e": 8.2
+          }
+        ],
+        "pattern_expected": "multi-tone",
+        "pattern_predicted": "multi-tone",
+        "pattern_confidence": "low",
+        "pattern_repetition": 0.106,
+        "pattern_correct": true,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 28.81
+      },
+      {
+        "id": "real_07_denim_twill",
+        "title": "Denim Fabric",
+        "creator": "stolte-sawa",
+        "license": "by 2.0",
+        "anchor_hex": "#747c88",
+        "anchor_description": "blue-grey denim twill",
+        "source_size": [
+          600,
+          399
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#7f8186",
+        "top1_name": "Gray",
+        "top1_share": 24.9,
+        "top1_delta_e": 4.38,
+        "top1_hit": true,
+        "top2_delta_e": 4.38,
+        "top2_hit": true,
+        "palette": [
+          {
+            "hex": "#7f8186",
+            "name": "Gray",
+            "share": 24.9,
+            "delta_e": 2.8
+          },
+          {
+            "hex": "#6a6b71",
+            "name": "Dimgray",
+            "share": 24.3,
+            "delta_e": 3.5
+          },
+          {
+            "hex": "#54555c",
+            "name": "Dimgray",
+            "share": 21.1,
+            "delta_e": 8.3
+          },
+          {
+            "hex": "#96979a",
+            "name": "Darkgray",
+            "share": 19.0,
+            "delta_e": 5.8
+          },
+          {
+            "hex": "#3c3e45",
+            "name": "Charcoal",
+            "share": 10.7,
+            "delta_e": 6.2
+          }
+        ],
+        "pattern_expected": "subtle texture",
+        "pattern_predicted": "periodic / geometric",
+        "pattern_confidence": "low",
+        "pattern_repetition": 0.722,
+        "pattern_correct": false,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 4.38
+      },
+      {
+        "id": "real_08_silk_colours",
+        "title": "Silk Fabrics",
+        "creator": "Kelly McCarthy",
+        "license": "by-sa 2.0",
+        "anchor_hex": "#d94e3f",
+        "anchor_description": "wall of red/orange/pink silk fabrics",
+        "source_size": [
+          600,
+          401
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#c22b18",
+        "top1_name": "Firebrick",
+        "top1_share": 36.4,
+        "top1_delta_e": 9.84,
+        "top1_hit": true,
+        "top2_delta_e": 9.84,
+        "top2_hit": true,
+        "palette": [
+          {
+            "hex": "#c22b18",
+            "name": "Firebrick",
+            "share": 36.4,
+            "delta_e": 5.5
+          },
+          {
+            "hex": "#e18541",
+            "name": "Peru",
+            "share": 27.4,
+            "delta_e": 5.0
+          },
+          {
+            "hex": "#713718",
+            "name": "Saddlebrown",
+            "share": 16.1,
+            "delta_e": 7.4
+          },
+          {
+            "hex": "#eecaaa",
+            "name": "Peachpuff",
+            "share": 13.8,
+            "delta_e": 3.7
+          },
+          {
+            "hex": "#dab123",
+            "name": "Mustard",
+            "share": 6.3,
+            "delta_e": 2.9
+          }
+        ],
+        "pattern_expected": "multi-tone",
+        "pattern_predicted": "multi-tone",
+        "pattern_confidence": "medium",
+        "pattern_repetition": 0.171,
+        "pattern_correct": true,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 9.84
+      },
+      {
+        "id": "real_09_taupe_linen",
+        "title": "linen fabric",
+        "creator": "Mr Thinktank",
+        "license": "by 2.0",
+        "anchor_hex": "#8b8178",
+        "anchor_description": "warm taupe linen",
+        "source_size": [
+          600,
+          449
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#796d65",
+        "top1_name": "Dimgray",
+        "top1_share": 27.4,
+        "top1_delta_e": 7.82,
+        "top1_hit": true,
+        "top2_delta_e": 7.82,
+        "top2_hit": true,
+        "palette": [
+          {
+            "hex": "#796d65",
+            "name": "Dimgray",
+            "share": 27.4,
+            "delta_e": 7.1
+          },
+          {
+            "hex": "#6b5f57",
+            "name": "Dimgray",
+            "share": 26.8,
+            "delta_e": 7.4
+          },
+          {
+            "hex": "#897d75",
+            "name": "Gray",
+            "share": 21.0,
+            "delta_e": 6.5
+          },
+          {
+            "hex": "#5b4f48",
+            "name": "Mocha",
+            "share": 15.4,
+            "delta_e": 9.7
+          },
+          {
+            "hex": "#9e9289",
+            "name": "Greige",
+            "share": 9.4,
+            "delta_e": 7.5
+          }
+        ],
+        "pattern_expected": "subtle texture",
+        "pattern_predicted": "solid or tonal",
+        "pattern_confidence": "medium",
+        "pattern_repetition": 0.43,
+        "pattern_correct": false,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 7.82
+      },
+      {
+        "id": "real_10_pink_teal_stripes",
+        "title": "Light, colorful linen fabric. So pretty",
+        "creator": "deb roby",
+        "license": "by 2.0",
+        "anchor_hex": "#d98fa4",
+        "anchor_description": "pink and pale-blue striped linen",
+        "source_size": [
+          600,
+          449
+        ],
+        "segmentation": "whole",
+        "top1_hex": "#c8cfcc",
+        "top1_name": "Lightgray",
+        "top1_share": 38.5,
+        "top1_delta_e": 30.8,
+        "top1_hit": false,
+        "top2_delta_e": 12.05,
+        "top2_hit": false,
+        "palette": [
+          {
+            "hex": "#c8cfcc",
+            "name": "Lightgray",
+            "share": 38.5,
+            "delta_e": 4.3
+          },
+          {
+            "hex": "#e2bbcb",
+            "name": "Thistle",
+            "share": 22.7,
+            "delta_e": 5.3
+          },
+          {
+            "hex": "#c0839d",
+            "name": "Palevioletred",
+            "share": 14.3,
+            "delta_e": 7.6
+          },
+          {
+            "hex": "#9f3553",
+            "name": "Wine",
+            "share": 13.5,
+            "delta_e": 10.3
+          },
+          {
+            "hex": "#898168",
+            "name": "Gray",
+            "share": 11.0,
+            "delta_e": 11.1
+          }
+        ],
+        "pattern_expected": "periodic / geometric",
+        "pattern_predicted": "periodic / geometric",
+        "pattern_confidence": "medium",
+        "pattern_repetition": 0.813,
+        "pattern_correct": true,
+        "surface_predicted": "fine-detailed",
+        "top1_name_delta_e": 30.8
+      }
+    ],
+    "n": 10,
+    "top1_anchor_hits": 6,
+    "top2_anchor_hits": 7,
+    "pattern_correct": 6,
+    "pattern_accuracy": 0.6,
+    "mean_top1_delta_e": 14.86,
+    "median_top1_delta_e": 10.14,
+    "anchor_tolerance_delta_e": 12.0
+  },
+  "naming": {
+    "exact_original_8": {
+      "ciede2000": {
+        "correct": 8,
+        "total": 8,
+        "accuracy": 1.0
+      },
+      "lab76": {
+        "correct": 8,
+        "total": 8,
+        "accuracy": 1.0
+      },
+      "rgb": {
+        "correct": 8,
+        "total": 8,
+        "accuracy": 1.0
+      }
+    },
+    "perturbation_retention": {
+      "ciede2000": {
+        "sigma_6": {
+          "correct": 353,
+          "total": 400,
+          "accuracy": 0.882
+        },
+        "sigma_12": {
+          "correct": 233,
+          "total": 400,
+          "accuracy": 0.583
+        },
+        "sigma_20": {
+          "correct": 142,
+          "total": 400,
+          "accuracy": 0.355
+        }
+      },
+      "lab76": {
+        "sigma_6": {
+          "correct": 352,
+          "total": 400,
+          "accuracy": 0.88
+        },
+        "sigma_12": {
+          "correct": 231,
+          "total": 400,
+          "accuracy": 0.578
+        },
+        "sigma_20": {
+          "correct": 118,
+          "total": 400,
+          "accuracy": 0.295
+        }
+      },
+      "rgb": {
+        "sigma_6": {
+          "correct": 366,
+          "total": 400,
+          "accuracy": 0.915
+        },
+        "sigma_12": {
+          "correct": 269,
+          "total": 400,
+          "accuracy": 0.672
+        },
+        "sigma_20": {
+          "correct": 161,
+          "total": 400,
+          "accuracy": 0.403
+        }
+      }
+    },
+    "latency": {
+      "ciede2000": {
+        "queries": 1000,
+        "ms_per_query": 0.0989,
+        "queries_per_sec": 10106.5
+      },
+      "lab76": {
+        "queries": 1000,
+        "ms_per_query": 0.0275,
+        "queries_per_sec": 36417.4
+      },
+      "rgb": {
+        "queries": 1000,
+        "ms_per_query": 0.0128,
+        "queries_per_sec": 77961.1
+      }
+    }
+  },
+  "robustness": {
+    "palette_transform_robustness": [
+      {
+        "transform": "jpeg_q90",
+        "weighted_mean_delta_e": 0.244,
+        "top1_delta_e": 0.0,
+        "n_clusters": 5,
+        "sums_to_100": true
+      },
+      {
+        "transform": "jpeg_q70",
+        "weighted_mean_delta_e": 0.273,
+        "top1_delta_e": 0.0,
+        "n_clusters": 5,
+        "sums_to_100": true
+      },
+      {
+        "transform": "jpeg_q50",
+        "weighted_mean_delta_e": 0.762,
+        "top1_delta_e": 0.698,
+        "n_clusters": 5,
+        "sums_to_100": true
+      },
+      {
+        "transform": "webp_q80",
+        "weighted_mean_delta_e": 0.154,
+        "top1_delta_e": 0.227,
+        "n_clusters": 5,
+        "sums_to_100": true
+      },
+      {
+        "transform": "resize_50pct",
+        "weighted_mean_delta_e": 0.0,
+        "top1_delta_e": 0.0,
+        "n_clusters": 3,
+        "sums_to_100": true
+      }
+    ],
+    "pattern_transform_robustness": {
+      "clean_label": "periodic / geometric",
+      "clean_repetition": 0.986,
+      "rows": [
+        {
+          "transform": "jpeg_q90",
+          "predicted": "periodic / geometric",
+          "repetition_score": 0.986,
+          "same_as_clean": true
+        },
+        {
+          "transform": "jpeg_q60",
+          "predicted": "periodic / geometric",
+          "repetition_score": 0.986,
+          "same_as_clean": true
+        },
+        {
+          "transform": "resize_50pct",
+          "predicted": "periodic / geometric",
+          "repetition_score": 0.986,
+          "same_as_clean": true
+        }
+      ]
+    },
+    "determinism": {
+      "identical_repeats": true,
+      "n_repeats": 3,
+      "seed42_top1": {
+        "hex": "#ae9997",
+        "name": "Rosybrown",
+        "share": 26.9
+      }
+    },
+    "seed_sensitivity": {
+      "0": {
+        "top1_hex": "#b09c9a",
+        "top1_share": 26.1,
+        "mean_matched_delta_e_to_seed42": 0.71,
+        "same_profile": true
+      },
+      "1": {
+        "top1_hex": "#ae9997",
+        "top1_share": 27.2,
+        "mean_matched_delta_e_to_seed42": 0.47,
+        "same_profile": true
+      },
+      "7": {
+        "top1_hex": "#b09c9a",
+        "top1_share": 26.1,
+        "mean_matched_delta_e_to_seed42": 0.94,
+        "same_profile": true
+      },
+      "123": {
+        "top1_hex": "#ae9997",
+        "top1_share": 27.6,
+        "mean_matched_delta_e_to_seed42": 0.69,
+        "same_profile": true
+      }
+    },
+    "k_sensitivity": [
+      {
+        "k_requested": 3,
+        "n_clusters": 3,
+        "top1_hex": "#997c79",
+        "top1_share": 41.6,
+        "profile": {
+          "surface": "fine-detailed",
+          "surface_confidence": "medium",
+          "pattern": "multi-tone",
+          "pattern_confidence": "medium",
+          "lightness": "medium",
+          "sheen": "high"
+        },
+        "sums_to_100": true
+      },
+      {
+        "k_requested": 5,
+        "n_clusters": 5,
+        "top1_hex": "#ae9997",
+        "top1_share": 26.9,
+        "profile": {
+          "surface": "fine-detailed",
+          "surface_confidence": "medium",
+          "pattern": "multi-tone",
+          "pattern_confidence": "medium",
+          "lightness": "medium",
+          "sheen": "high"
+        },
+        "sums_to_100": true
+      },
+      {
+        "k_requested": 7,
+        "n_clusters": 7,
+        "top1_hex": "#a78f8d",
+        "top1_share": 20.7,
+        "profile": {
+          "surface": "fine-detailed",
+          "surface_confidence": "medium",
+          "pattern": "multi-tone",
+          "pattern_confidence": "medium",
+          "lightness": "medium",
+          "sheen": "high"
+        },
+        "sums_to_100": true
+      }
+    ]
+  },
+  "validation": {
+    "valid_formats": [
+      {
+        "format": "PNG",
+        "loaded": true,
+        "error": null
+      },
+      {
+        "format": "JPEG",
+        "loaded": true,
+        "error": null
+      },
+      {
+        "format": "WEBP",
+        "loaded": true,
+        "error": null
+      },
+      {
+        "format": "BMP",
+        "loaded": true,
+        "error": null
+      },
+      {
+        "format": "TIFF",
+        "loaded": true,
+        "error": null
+      }
+    ],
+    "valid_passed": 5,
+    "valid_total": 5,
+    "invalid_cases": [
+      {
+        "case": "empty_bytes",
+        "expected_code": "empty",
+        "actual_code": "empty",
+        "raised_validation_error": true,
+        "matched": true,
+        "user_message": "The selected file is empty (0 bytes)."
+      },
+      {
+        "case": "plain_text_bytes",
+        "expected_code": "unsupported_format",
+        "actual_code": "unsupported_format",
+        "raised_validation_error": true,
+        "matched": true,
+        "user_message": "This file is not a readable image. Please upload a JPG, PNG, WEBP, BMP or TIFF image."
+      },
+      {
+        "case": "gif_image",
+        "expected_code": "unsupported_format",
+        "actual_code": "unsupported_format",
+        "raised_validation_error": true,
+        "matched": true,
+        "user_message": "Unsupported image format (GIF). Please upload JPG, PNG, WEBP, BMP or TIFF."
+      },
+      {
+        "case": "truncated_png",
+        "expected_code": "corrupt",
+        "actual_code": "corrupt",
+        "raised_validation_error": true,
+        "matched": true,
+        "user_message": "The image file appears to be damaged or truncated."
+      },
+      {
+        "case": "oversize_bytes",
+        "expected_code": "too_large",
+        "actual_code": "too_large",
+        "raised_validation_error": true,
+        "matched": true,
+        "user_message": "The file is too large (2.9 MB). The limit is 1 MB."
+      },
+      {
+        "case": "oversize_pixels",
+        "expected_code": "too_large",
+        "actual_code": "too_large",
+        "raised_validation_error": true,
+        "matched": true,
+        "user_message": "The image is too large (1000 x 1000 pixels). The limit is 1 megapixels."
+      },
+      {
+        "case": "missing_path",
+        "expected_code": "not_found",
+        "actual_code": "not_found",
+        "raised_validation_error": true,
+        "matched": true,
+        "user_message": "The selected image file could not be found."
+      },
+      {
+        "case": "directory_path",
+        "expected_code": "not_found",
+        "actual_code": "not_found",
+        "raised_validation_error": true,
+        "matched": true,
+        "user_message": "The selected path is a folder, not an image file."
+      }
+    ],
+    "invalid_passed": 8,
+    "invalid_total": 8
+  },
+  "recommendations": {
+    "note": "Specification checks defined by the author (deterministic assertions on outputs), not a measure of fashion taste, user satisfaction or predictive accuracy.",
+    "checks_passed": 83,
+    "checks_total": 83,
+    "pass_rate": 1.0,
+    "garment_preference_rank1": {
+      "hits": 9,
+      "total": 9,
+      "rows": [
+        {
+          "garment_type": "crop_top",
+          "rank1": "crop_top",
+          "pass": true
+        },
+        {
+          "garment_type": "a_line_skirt",
+          "rank1": "a_line_skirt",
+          "pass": true
+        },
+        {
+          "garment_type": "maxi_skirt",
+          "rank1": "maxi_skirt",
+          "pass": true
+        },
+        {
+          "garment_type": "wrap_dress",
+          "rank1": "wrap_dress",
+          "pass": true
+        },
+        {
+          "garment_type": "shift_dress",
+          "rank1": "shift_dress",
+          "pass": true
+        },
+        {
+          "garment_type": "kurta",
+          "rank1": "kurta",
+          "pass": true
+        },
+        {
+          "garment_type": "shirt",
+          "rank1": "shirt",
+          "pass": true
+        },
+        {
+          "garment_type": "trousers",
+          "rank1": "trousers",
+          "pass": true
+        },
+        {
+          "garment_type": "co_ord_set",
+          "rank1": "co_ord_set",
+          "pass": true
+        }
+      ]
+    },
+    "per_image": [
+      {
+        "image": "sample_satin_lace",
+        "profile": {
+          "surface": "fine-detailed",
+          "surface_confidence": "medium",
+          "pattern": "multi-tone",
+          "pattern_confidence": "medium",
+          "lightness": "medium",
+          "sheen": "high"
+        },
+        "top_garment": "A-Line Skirt",
+        "top_score": 84.6,
+        "checks_passed": 10,
+        "checks_total": 10
+      },
+      {
+        "image": "synthetic_solid",
+        "profile": {
+          "surface": "smooth",
+          "surface_confidence": "medium",
+          "pattern": "solid or tonal",
+          "pattern_confidence": "medium",
+          "lightness": "medium",
+          "sheen": "low"
+        },
+        "top_garment": "A-Line Skirt",
+        "top_score": 90.4,
+        "checks_passed": 10,
+        "checks_total": 10
+      },
+      {
+        "image": "synthetic_gradient",
+        "profile": {
+          "surface": "smooth",
+          "surface_confidence": "medium",
+          "pattern": "solid or tonal",
+          "pattern_confidence": "medium",
+          "lightness": "medium",
+          "sheen": "moderate"
+        },
+        "top_garment": "Wrap Dress",
+        "top_score": 91.9,
+        "checks_passed": 10,
+        "checks_total": 10
+      },
+      {
+        "image": "synthetic_stripes",
+        "profile": {
+          "surface": "moderately textured",
+          "surface_confidence": "low",
+          "pattern": "periodic / geometric",
+          "pattern_confidence": "medium",
+          "lightness": "medium",
+          "sheen": "moderate"
+        },
+        "top_garment": "Co-ord Set",
+        "top_score": 85.9,
+        "checks_passed": 10,
+        "checks_total": 10
+      },
+      {
+        "image": "synthetic_two_tone",
+        "profile": {
+          "surface": "smooth",
+          "surface_confidence": "medium",
+          "pattern": "multi-tone",
+          "pattern_confidence": "medium",
+          "lightness": "medium",
+          "sheen": "moderate"
+        },
+        "top_garment": "A-Line Skirt",
+        "top_score": 87.8,
+        "checks_passed": 10,
+        "checks_total": 10
+      },
+      {
+        "image": "real_green_plaid",
+        "profile": {
+          "surface": "fine-detailed",
+          "surface_confidence": "medium",
+          "pattern": "periodic / geometric",
+          "pattern_confidence": "low",
+          "lightness": "medium",
+          "sheen": "moderate"
+        },
+        "top_garment": "Co-ord Set",
+        "top_score": 85.2,
+        "checks_passed": 10,
+        "checks_total": 10
+      },
+      {
+        "image": "real_floral",
+        "profile": {
+          "surface": "fine-detailed",
+          "surface_confidence": "medium",
+          "pattern": "multi-tone",
+          "pattern_confidence": "low",
+          "lightness": "medium",
+          "sheen": "high"
+        },
+        "top_garment": "A-Line Skirt",
+        "top_score": 84.6,
+        "checks_passed": 10,
+        "checks_total": 10
+      },
+      {
+        "image": "plain_backdrop_product",
+        "profile": {
+          "surface": "smooth",
+          "surface_confidence": "medium",
+          "pattern": "solid or tonal",
+          "pattern_confidence": "medium",
+          "lightness": "dark",
+          "sheen": "low"
+        },
+        "top_garment": "A-Line Skirt",
+        "top_score": 89.6,
+        "checks_passed": 10,
+        "checks_total": 10
+      }
+    ],
+    "failed_checks": [],
+    "checks": [
+      {
+        "check": "sample_satin_lace: 5_garment_recs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample_satin_lace: scores_in_0_100",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample_satin_lace: every_rec_has_reasons",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample_satin_lace: breakdown_has_combined",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample_satin_lace: companions_at_least_4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample_satin_lace: companions_exclude_fabric_colours",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample_satin_lace: styling_combos_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample_satin_lace: two_occasion_suggestions",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample_satin_lace: disclaimer_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample_satin_lace: deterministic",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: 5_garment_recs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: scores_in_0_100",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: every_rec_has_reasons",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: breakdown_has_combined",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: companions_at_least_4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: companions_exclude_fabric_colours",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: styling_combos_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: two_occasion_suggestions",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: disclaimer_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_solid: deterministic",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: 5_garment_recs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: scores_in_0_100",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: every_rec_has_reasons",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: breakdown_has_combined",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: companions_at_least_4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: companions_exclude_fabric_colours",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: styling_combos_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: two_occasion_suggestions",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: disclaimer_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_gradient: deterministic",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: 5_garment_recs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: scores_in_0_100",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: every_rec_has_reasons",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: breakdown_has_combined",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: companions_at_least_4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: companions_exclude_fabric_colours",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: styling_combos_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: two_occasion_suggestions",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: disclaimer_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_stripes: deterministic",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: 5_garment_recs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: scores_in_0_100",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: every_rec_has_reasons",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: breakdown_has_combined",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: companions_at_least_4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: companions_exclude_fabric_colours",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: styling_combos_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: two_occasion_suggestions",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: disclaimer_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "synthetic_two_tone: deterministic",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: 5_garment_recs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: scores_in_0_100",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: every_rec_has_reasons",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: breakdown_has_combined",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: companions_at_least_4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: companions_exclude_fabric_colours",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: styling_combos_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: two_occasion_suggestions",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: disclaimer_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_green_plaid: deterministic",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: 5_garment_recs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: scores_in_0_100",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: every_rec_has_reasons",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: breakdown_has_combined",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: companions_at_least_4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: companions_exclude_fabric_colours",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: styling_combos_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: two_occasion_suggestions",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: disclaimer_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "real_floral: deterministic",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: 5_garment_recs",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: scores_in_0_100",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: every_rec_has_reasons",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: breakdown_has_combined",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: companions_at_least_4",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: companions_exclude_fabric_colours",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: styling_combos_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: two_occasion_suggestions",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: disclaimer_present",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "plain_backdrop_product: deterministic",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "sample: garment preference rank-1 (9 garment types)",
+        "passed": true,
+        "detail": "9/9"
+      },
+      {
+        "check": "sample: preferred colours flagged (Ivory, Sage Green)",
+        "passed": true,
+        "detail": "Ivory, Sage Green"
+      },
+      {
+        "check": "sample: full brief puts Kurta first and festive first",
+        "passed": true,
+        "detail": ""
+      }
+    ]
+  },
+  "timings": {
+    "runs": 15,
+    "image": "data/sample_images/fabric.png",
+    "analysis_resolution": [
+      365,
+      512
+    ],
+    "stages_ms": {
+      "load_ms": {
+        "median": 49.95,
+        "p95": 51.46,
+        "min": 49.55,
+        "max": 51.5
+      },
+      "preprocess_ms": {
+        "median": 4.22,
+        "p95": 4.25,
+        "min": 4.16,
+        "max": 4.26
+      },
+      "segmentation_ms": {
+        "median": 2.2,
+        "p95": 2.34,
+        "min": 1.91,
+        "max": 2.35
+      },
+      "palette_ms": {
+        "median": 73.98,
+        "p95": 86.59,
+        "min": 65.17,
+        "max": 92.69
+      },
+      "fabric_analysis_ms": {
+        "median": 43.45,
+        "p95": 44.02,
+        "min": 42.24,
+        "max": 44.04
+      },
+      "visual_total_ms": {
+        "median": 175.16,
+        "p95": 186.11,
+        "min": 164.14,
+        "max": 192.17
+      },
+      "recommendation_ms": {
+        "median": 103.38,
+        "p95": 104.04,
+        "min": 102.82,
+        "max": 104.1
+      },
+      "total_ms": {
+        "median": 277.98,
+        "p95": 289.8,
+        "min": 267.76,
+        "max": 295.55
+      }
+    },
+    "wall_clock_ms": {
+      "median": 278.03,
+      "p95": 289.86,
+      "min": 267.97,
+      "max": 295.6
+    },
+    "palette_only_ms": {
+      "lab": {
+        "median": 67.42,
+        "p95": 68.82,
+        "min": 65.09,
+        "max": 68.9
+      },
+      "rgb": {
+        "median": 48.01,
+        "p95": 49.05,
+        "min": 47.45,
+        "max": 49.27
+      }
+    }
+  },
+  "runtime_seconds": 14.42,
+  "summary": {
+    "palette_clean_mean_delta_e": {
+      "lab": 0.0,
+      "rgb": 0.0
+    },
+    "palette_shaded_mean_delta_e": {
+      "lab": 1.696,
+      "rgb": 1.765
+    },
+    "pattern_synthetic_accuracy": "10/10",
+    "real_top1_anchor_hits": "6/10",
+    "real_top2_anchor_hits": "7/10",
+    "real_pattern_agreement": "6/10",
+    "naming_ciede2000_sigma12": 0.583,
+    "validation": "5/5 valid, 8/8 invalid",
+    "rubric": "83/83",
+    "median_total_ms": 277.98
+  }
+}
